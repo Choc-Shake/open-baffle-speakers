@@ -4,6 +4,8 @@ A pair of tall wooden open-baffle speakers my dad and I built, each with an 8-in
 
 <p align="center"><img src="images/finished-front.jpg" alt="Finished open-baffle speaker" width="480"></p>
 
+**Status:** built and in use. Better photos coming.
+
 ## Design
 
 - **Baffle:** a single wooden slab about 30 inches tall with bowed sides, standing on two wooden feet, with no box behind it. Sound radiates from the front and back, which gives a wide, open sound. The Fast-8 sits in a large routed bowl so it mounts flush, and the tweeter is set into a counterbore below it. The speakers sit at least about 3 ft from the wall.
