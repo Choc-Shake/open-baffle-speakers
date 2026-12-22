@@ -13,11 +13,10 @@ Check the DC resistance of all four drivers and confirm the two tweeters match w
 Follow [test-plan.md](test-plan.md) before mounting anything.
 
 ## 4. Finish the baffle
-1. Sand, then mask the curved zones.
-2. Seal the natural blonde zones first so they resist later stains.
-3. Stain each zone separately: honey-cherry, dark walnut, slate-blue accent. Gel stain suits blotch-prone pine. Mix any custom colour within one product line and test on scrap first.
-4. Let gel stain dry about 72 hours before a water-based topcoat, longer in a cold room.
-5. Satin clear coat over everything. Plan on 8–10 days for the whole finish.
+1. Sand the baffle and feet, rounding over the driver bowl and edges.
+2. Stain. Gel stain suits blotch-prone softwood; test the colour on scrap first.
+3. Let gel stain dry about 72 hours before a water-based topcoat, longer in a cold room.
+4. Clear-coat everything. Plan on over a week for the whole finish.
 
 ## 5. Mount and wire
 1. Assemble the binding posts onto their plate, drill a wire hole near the bottom centre of the rear, and screw the plate on.
